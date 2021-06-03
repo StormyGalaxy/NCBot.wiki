@@ -1,6 +1,6 @@
-#Commands for the bot:
+# Commands for the bot:
 
-###Admin:
+### Admin:
 
 addrole Add a role to a user.
 
@@ -26,6 +26,6 @@ selfroleset Manage selfroles.
 ***
 
 
-###Uptime:
+### Uptime:
 
 uptime Shows NCBot's uptime.
