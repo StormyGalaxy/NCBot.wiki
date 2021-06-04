@@ -22,17 +22,17 @@ Change how announcements are sent in this guild.
 Edit role settings.
 
 
-**=removerole **
+**=removerole**
 
 Remove a role from a user.
 
 
-**=selfrole **
+**=selfrole**
 
 Add or remove a selfrole from yourself.
 
 
-**=selfroleset **
+**=selfroleset**
 
 Manage selfroles.
 
@@ -42,7 +42,7 @@ Manage selfroles.
 
 ### Uptime:
 
-**=uptime **
+**=uptime**
 
 Shows NCBot's uptime.
 
@@ -52,102 +52,102 @@ Shows NCBot's uptime.
 
 ### Audio:
 
-=audioset 
+**=audioset**
 
 Music configuration options.
 
 
-=audiostats 
+**=audiostats**
 
 Audio stats.
 
 
-=autoplay 
+**=autoplay**
 
 Starts auto play.
 
 
-=bump 
+**=bump**
 
 Bump a track number to the top of the queue.
 
 
-=bumpplay 
+**=bumpplay**
 
 Force play a URL or search for a track.
 
 
-=disconnect 
+**=disconnect**
 
 Disconnect from the voice channel.
 
 
-=eq 
+**=eq**
 
 Equalizer management.
 
 
-=genre 
+**=genre**
 
 Pick a Spotify playlist from a list of categories to start playing.
 
 
-=now 
+**=now**
 
 Now playing.
 
 
-=pause 
+**=pause**
 
 Pause or resume a playing track.
 
 
-=percent 
+**=percent**
 
 Queue percentage.
 
 
-=play 
+**=play**
 
 Play the specified track or search for a close match.
 
 
-=playlist 
+**=playlist**
 
 Playlist configuration options.
 
 
-=prev 
+**=prev**
 
 Skip to the start of the previously played track.
 
 
-=queue 
+**=queue**
 
 List the songs in the queue.
 
 
-=remove 
+**=remove**
 
 Remove a specific track number from the queue.
 
 
-=repeat 
+**=repeat**
 
 Toggle repeat.
 
 
-=search 
+**=search**
 
 Pick a track with a search.
 
 
-=seek 
+**=seek**
 
 Seek ahead or behind on a track by seconds or a to a specific time.
 
 
-=shuffle 
+**=shuffle**
 
 Toggle shuffle.
 
